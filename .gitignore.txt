@@ -1,0 +1,32 @@
+# ======================
+# GERAL
+# ======================
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+# ======================
+# BACKEND - JAVA / SPRING
+# ======================
+agenda_fisioterapia/target/
+agenda_fisioterapia/.classpath
+agenda_fisioterapia/.project
+agenda_fisioterapia/.settings/
+
+# ======================
+# FRONTEND - ANGULAR
+# ======================
+frontend-clinica/node_modules/
+frontend-clinica/dist/
+frontend-clinica/.angular/
+frontend-clinica/.vscode/
+frontend-clinica/.cache/
+
+# ======================
+# AMBIENTE
+# ======================
+.env
+.env.local
+.env.development
+.env.production
