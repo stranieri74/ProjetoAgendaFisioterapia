@@ -1,0 +1,5 @@
+para iniciar a api http://localhost:4200
+
+C:\ProjetoFaculdade\Pos-Graduacao\TCC\ProjetoAgendaFisioterapia\frontend-clinica
+
+ng serve

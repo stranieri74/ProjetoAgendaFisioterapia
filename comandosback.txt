@@ -1,0 +1,76 @@
+comando para iniciar a api
+npm run dev
+
+instalando criptografia
+npm install bcryptjs
+
+caminho
+C:\ProjetoFaculdade\Pos-Graduacao\TCC\ProjetoAgendaFisioterapia\agenda_fisioterapia
+npm run dev
+
+-- atualizando prisma
+npx prisma db pull --schema=src/prisma/schema.prisma
+npx prisma migrate dev --name add_agendaDia --schema=src/prisma/schema.prisma
+npx prisma generate --schema=src/prisma/schema.prisma
+
+npx prisma db push
+--instalando token
+npm install jsonwebtoken
+
+
+
+---------------------------------------------------testes dos repositorios
+{
+  "nome": "José Augusto",
+  "email": "jose.augusto@agroti.com.br",
+  "telefone": "11988887779",
+  "cpf": "39015158879",
+  "dataNascimento": "1994-09-16",
+  "cep": "14180085",
+  "uf": "SP",
+  "cidade": "Pontal",
+  "endereco": "Rua Antonio Zanoni",
+  "numero": 47,
+  "bairro": "centro",
+  "celular": "16991337446",
+  "convenio": "sermed",
+  "sexo": 0,
+  "estadoCivil":0
+}
+
+-- inserindo na tabela usuario
+{
+  "login": "admin",
+  "senha": "123456",
+  "perfil": "ADMIN",
+  "ativo": true,
+  "funcionarioId": 2
+}
+
+-- inserindo prontuario
+{
+  "pacienteId": 1,
+  "profissionalId": 2,
+  "usuarioId": 1,
+  "data": "2026-01-13T09:00:00.000Z",
+  "tipo": "AVALIACAO",
+  "evolucao": "Paciente apresenta dor no ombro direito e limitações de movimento. Avaliação inicial realizada."
+}
+
+{
+  "pacienteId": 1,
+  "profissionalId": 2,
+  "usuarioId": 1,
+  "data": "2026-01-14T10:30:00.000Z",
+  "tipo": "SESSAO",
+  "evolucao": "Paciente realizou exercícios de fortalecimento e alongamento. Dor reduziu em 30%."
+}
+
+{
+  "pacienteId": 1,
+  "profissionalId": 2,
+  "usuarioId": 1,
+  "data": "2026-01-20T15:00:00.000Z",
+  "tipo": "ALTA",
+  "evolucao": "Paciente recebeu alta. Melhorias completas na mobilidade do ombro e ausência de dor significativa."
+}
